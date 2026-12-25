@@ -7,7 +7,7 @@ import sys
 BASE = "https://global-bank-ifsc-emi-hub.onrender.com"
 SITE = "Global & India Bank IFSC, SWIFT, MICR & Loan Prepayment Calculator Hub"
 KEY = "7eb957f3545445daae0adcbab99f28df"
-WA = "919876543210"
+WA = "919827060887"
 COUPON = "VIP0PROC"
 # Set ONLY to a page with the lender's written terms for this code. Empty = coupon hidden.
 OFFER_TERMS_URL = ""
